@@ -1,5 +1,25 @@
 # Changelog
 
+## v0.1.2
+
+[compare changes](https://github.com/BayBreezy/nuxt-tour/compare/v0.1.1...v0.1.2)
+
+### 🩹 Fixes
+
+- Pin bun version to match lockfile format for netlify builds ([8cd03e4](https://github.com/BayBreezy/nuxt-tour/commit/8cd03e4))
+- Add node-gyp to docs so better-sqlite3 can build on netlify ([e9531ef](https://github.com/BayBreezy/nuxt-tour/commit/e9531ef))
+- Include module sources in root tsconfig so type-aware lint passes ([1d55b9d](https://github.com/BayBreezy/nuxt-tour/commit/1d55b9d))
+
+### 🏡 Chore
+
+- **release:** V0.1.1 ([2e8847b](https://github.com/BayBreezy/nuxt-tour/commit/2e8847b))
+- Bump deps ([29a422e](https://github.com/BayBreezy/nuxt-tour/commit/29a422e))
+- **docs:** Update dependencies ([1347d73](https://github.com/BayBreezy/nuxt-tour/commit/1347d73))
+
+### ❤️ Contributors
+
+- Behon Baker ([@BayBreezy](https://github.com/BayBreezy))
+
 ## v0.1.1
 
 [compare changes](https://github.com/BayBreezy/nuxt-tour/compare/v0.1.0...v0.1.1)
