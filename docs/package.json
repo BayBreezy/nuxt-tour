@@ -23,12 +23,12 @@
     "@antfu/ni": "latest",
     "@types/node": "latest",
     "node-gyp": "latest",
-    "nuxt": "^4.6.0",
+    "nuxt": "^4.7.0",
     "typescript": "6.0.3",
     "vue": "latest"
   },
-   "overrides": {
-    "mdast-util-to-markdown": "2.1.2"
+  "overrides": {
+    "mdast-util-to-markdown": "2.2.5"
   },
   "packageManager": "bun@1.4.2",
   "trustedDependencies": [
