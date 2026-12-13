@@ -24,7 +24,7 @@
     "@types/node": "latest",
     "node-gyp": "latest",
     "nuxt": "^4.7.1",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "vue": "latest"
   },
   "packageManager": "bun@1.4.2",
