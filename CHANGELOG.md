@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.1.3
+
+[compare changes](https://github.com/BayBreezy/nuxt-tour/compare/v0.1.2...v0.1.3)
+
+### 🩹 Fixes
+
+- Publish the built module instead of the dev stub ([9a9439b](https://github.com/BayBreezy/nuxt-tour/commit/9a9439b))
+
+### 🏡 Chore
+
+- Update actions/checkout and actions/setup-node to v7 in CI workflows ([b24562b](https://github.com/BayBreezy/nuxt-tour/commit/b24562b))
+
+### ❤️ Contributors
+
+- Behon Baker ([@BayBreezy](https://github.com/BayBreezy))
+
 ## v0.1.2
 
 [compare changes](https://github.com/BayBreezy/nuxt-tour/compare/v0.1.1...v0.1.2)
