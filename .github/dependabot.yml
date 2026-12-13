@@ -3,10 +3,10 @@
 
 version: 2
 updates:
-  - package-ecosystem: "npm"
+  - package-ecosystem: "bun"
     directories:
       - "/"
-      - "/playground"
+      - "/docs"
     schedule:
       interval: "weekly"
       day: "sunday"

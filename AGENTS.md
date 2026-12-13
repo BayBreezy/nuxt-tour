@@ -66,7 +66,8 @@ test/
     storage/                     # saveToLocalStorage: 'end' fixture
 .github/
   workflows/ci.yml               # Lint + typecheck + test on push/PR
-  workflows/release.yml          # Manual workflow_dispatch release to npm
+  workflows/release.yml          # Manual workflow_dispatch: version bump + release PR
+  workflows/publish.yml          # Manual workflow_dispatch: tag + publish to npm
   ISSUE_TEMPLATE/bug_report.yml
   ISSUE_TEMPLATE/feature_request.yml
 CONTRIBUTING.md
@@ -211,9 +212,9 @@ Users override them by targeting `#nt-tooltip` in their own CSS. There is no nee
 
 ## Release process
 
-Releases are done via the **Release** GitHub Actions workflow — not from the command line. Navigate to Actions → Release → Run workflow, pick the bump type (`patch` / `minor` / `major` / `prerelease`), and click Run. The workflow runs changelogen, pushes the tag, and publishes to npm with provenance.
+Releases are done via two GitHub Actions workflows, not from the command line. Run **Release** (Actions → Release → Run workflow) and pick the bump type (`patch` / `minor` / `major` / `prerelease`); it runs changelogen and opens a draft release PR. Merge that PR, then run **Publish** with the new version; it tags the commit and publishes to npm with provenance.
 
-You will need an `NPM_TOKEN` secret configured in the repo settings for publishing to work.
+Publishing uses npm [trusted publishing](https://docs.npmjs.com/trusted-publishers) for `publish.yml`, so no npm token is needed.
 
 ---
 

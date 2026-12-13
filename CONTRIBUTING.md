@@ -111,7 +111,9 @@ test/                          # Vitest tests
 
 ## Releases
 
-Releases are made by the maintainer via the **Release** GitHub Actions workflow (Actions → Release → Run workflow). You pick the bump type (`patch` / `minor` / `major` / `prerelease`) and the workflow handles changelogen, git tagging, and npm publishing with provenance.
+Releases are made by the maintainer. Releases are done via two GitHub Actions workflows, not from the command line. Run **Release** (Actions → Release → Run workflow) and pick the bump type (`patch` / `minor` / `major` / `prerelease`); it runs changelogen and opens a draft release PR. Merge that PR, then run **Publish** with the new version; it tags the commit and publishes to npm with provenance.
+
+Publishing uses npm [trusted publishing](https://docs.npmjs.com/trusted-publishers) for `publish.yml`, so no npm token is needed.
 
 ## Getting help
 
