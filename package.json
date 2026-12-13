@@ -72,7 +72,7 @@
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.4.1"
   },
