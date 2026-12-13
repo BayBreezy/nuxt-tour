@@ -12,3 +12,6 @@ updates:
       day: "sunday"
       time: "06:00"
       timezone: "America/Jamaica"
+    ignore:
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
