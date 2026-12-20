@@ -74,7 +74,7 @@
     "oxlint-tsgolint": "^7.0.2009",
     "typescript": "6.0.3",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.1"
+    "vue-tsc": "^3.4.3"
   },
   "lint-staged": {
     "*.{js,ts,vue,css,mjs,cjs}": "oxfmt --no-error-on-unmatched-pattern",
