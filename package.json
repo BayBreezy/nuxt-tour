@@ -61,7 +61,7 @@
     "jump.js": "^1.0.2"
   },
   "devDependencies": {
-    "@antfu/ni": "^30.6.0",
+    "@antfu/ni": "^30.7.0",
     "@nuxt/devtools": "^4.3.0",
     "@nuxt/module-builder": "^1.0.4",
     "@nuxt/schema": "^4.7.1",
