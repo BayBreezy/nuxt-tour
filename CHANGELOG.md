@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.1.4
+
+[compare changes](https://github.com/BayBreezy/nuxt-tour/compare/v0.1.3...v0.1.4)
+
+### 🏡 Chore
+
+- **docs:** Update dependencies ([f069577](https://github.com/BayBreezy/nuxt-tour/commit/f069577))
+
+### 🤖 CI
+
+- Ignore TypeScript major updates in Dependabot ([03828c2](https://github.com/BayBreezy/nuxt-tour/commit/03828c2))
+
+### ❤️ Contributors
+
+- Behon Baker ([@BayBreezy](https://github.com/BayBreezy))
+
 ## v0.1.3
 
 [compare changes](https://github.com/BayBreezy/nuxt-tour/compare/v0.1.2...v0.1.3)
