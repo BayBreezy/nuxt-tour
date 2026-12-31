@@ -61,26 +61,26 @@
     "jump.js": "^1.0.2"
   },
   "devDependencies": {
-    "@antfu/ni": "^30.6.0",
-    "@nuxt/devtools": "^4.3.0",
+    "@antfu/ni": "^30.7.0",
+    "@nuxt/devtools": "^4.4.0",
     "@nuxt/module-builder": "^1.0.4",
     "@nuxt/schema": "^4.7.1",
     "@nuxt/test-utils": "^4.5.0",
     "@types/node": "^26.6.12",
     "changelogen": "^0.6.2",
     "nuxt": "^4.7.1",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
-    "oxlint-tsgolint": "^7.0.2009",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "typescript": "6.0.3",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.1"
+    "vue-tsc": "^3.4.5"
   },
   "lint-staged": {
     "*.{js,ts,vue,css,mjs,cjs}": "oxfmt --no-error-on-unmatched-pattern",
     "*.{js,jsx,ts,tsx,mjs,cjs}": "nr lint"
   },
-  "packageManager": "bun@1.4.0",
+  "packageManager": "bun@1.4.5",
   "trustedDependencies": [
     "@parcel/watcher",
     "esbuild"
